@@ -1,0 +1,10 @@
+# Ignore environment variables containing your secret API key
+backend/.env
+
+# Ignore heavy node dependency folders
+backend/node_modules/
+node_modules/
+
+# Ignore system specific files
+.DS_Store
+Thumbs.db
