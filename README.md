@@ -8,7 +8,6 @@ A clean, modern, and lightweight full-stack chatbot designed to help low-income 
 
 - **Dark-Themed Minimalist UI:** Styled with deep, neutral gray and white accents to provide an official, clean, and scannable interface.
 - **Session-Only Memory:** Chat history stays live and active within your current chat session using native Gemini context tracking, allowing the bot to handle counter-questions cleanly.
-- **Dynamic Suggestion Chips:** Clickable fast-access chips on the welcome screen to quickly guide users toward typical queries.
 - **Vanilla Implementation:** Zero external frontend frameworks (No React, Vue, or Tailwind) for lightning-fast loading and easy customization.
 
 ---
