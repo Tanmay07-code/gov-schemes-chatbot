@@ -3,11 +3,11 @@ const welcomeScreen = document.getElementById("welcomeScreen");
 const userInput = document.getElementById("userInput");
 const clearBtn = document.getElementById("clearBtn");
 
-// 1. Hooking up your Backend API
+// 1. Backend API
 async function callBackend(userMessage) {
   try {
     // Send only the clean text question directly
-    const response = await fetch("http://localhost:8000/api/chat", {
+    const response = await fetch("http://localhost:5000/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ question: userMessage }),
